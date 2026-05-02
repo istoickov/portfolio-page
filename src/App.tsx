@@ -1,103 +1,33 @@
 import { useState, useEffect } from 'react';
 import avatar from './avatar.png';
+import portfolioDataRaw from './portfolio-data.json';
 
-// Portfolio Data from CV
+// Portfolio Data from JSON
 const portfolioData = {
-  name: "Ivan Stoichkov",
-  title: "Senior Python Developer",
-  location: "Macedonia",
-  email: "iv.stoickov@gmail.com",
-  phone: "+389 (0)78 221 198",
-  linkedin: "https://linkedin.com/in/stoickov",
-  summary: "Experienced Python Developer with 8+ years building and maintaining web applications. Skilled in APIs, integrations, full-stack development, and data engineering (ETL pipelines, data processing, SQL/NoSQL).",
-  experience: [
-    {
-      company: "Arch Systems IO",
-      position: "Data Engineer / Senior Software Engineer",
-      period: "Dec 2025 - Present",
-      description: "Designed and maintained ETL pipelines and data architectures, processing large-scale datasets into standardized models; built backend services, implemented async workflows, performed data analysis and validation, monitored system performance, supported deployment, and ensured data accuracy, reliability, and team efficiency.",
-      technologies: "Python, Django, SQL, Pydantic, Pandas, RabbitMQ, Grafana, Jupyter Notebooks, JSON/XML/Parquet, AI tools (ChatGPT, Claude)"
-    },
-    {
-      company: "Luxe Software",
-      position: "Senior Software Engineer",
-      period: "Jun 2025 - Nov 2025",
-      description: "Developed backend and full-stack solutions, taking ownership of projects and driving technical decisions; improved system reliability and performance, and collaborated with cross-functional teams to deliver scalable, high-quality software.",
-      technologies: "Python, Django, Docker, Vue.js"
-    },
-    {
-      company: "Valtech",
-      position: "Senior Software Engineer",
-      period: "Apr 2024 - Jun 2025",
-      description: "Designed and developed serverless, event-driven microservices for fintech loan management and payment systems; implemented backend components, business logic, and third-party webhook integrations; ensured scalability, security, and performance; led feature scoping and technical decisions.",
-      technologies: "Python, Django, AWS Lambda, PostgreSQL, SQS, S3, Docker, Kubernetes, event-driven architecture, webhooks, unit & integration testing"
-    },
-    {
-      company: "Iprova",
-      position: "Senior Software Engineer",
-      period: "Mar 2023 - Apr 2024",
-      description: "Developed backend and full-stack components for a data-driven project, including ETL pipelines and core functionalities; built and maintained a custom Python library and Django management commands; improved performance through parallel processing; implemented security and data solutions.",
-      technologies: "Python, Django, Vue.js, PostgreSQL, Elasticsearch, Docker, Kubernetes, multithreading, multiprocessing, unit & integration testing"
-    },
-    {
-      company: "Polar Cape",
-      position: "Senior Software Engineer",
-      period: "Mar 2022 - Mar 2023",
-      description: "Developed backend components and REST APIs for a fintech risk management system, improving performance and implementing secure, scalable solutions; structured code using functional programming practices; managed dependencies and deployments with Docker and AWS ECS.",
-      technologies: "Python, FastAPI, Pydantic, Poetry, Docker, AWS ECS, AWS S3, DVC, GitHub Actions, CI/CD pipelines, unit & integration testing"
-    },
-    {
-      company: "Musala Soft",
-      position: "Mid/Senior Software Engineer",
-      period: "Jul 2021 - Mar 2022",
-      description: "Developed backend components and contributed as a Data/Backend Engineer on a data-driven project, handling data gathering, cleaning, and storage for analysis; optimized Elasticsearch queries and index structures for efficient data retrieval.",
-      technologies: "Python, Django, Elasticsearch"
-    },
-    {
-      company: "Intertec.io",
-      position: "Mid Software Engineer",
-      period: "Nov 2020 - Jul 2021",
-      description: "Developed serverless backend solutions for a medical software system using AWS Lambda to collect, process, and standardize data from multiple APIs; built real-time data pipelines as a Data/Backend Engineer using Scala and Spark.",
-      technologies: "Python, AWS Lambda, Scala, Apache Spark"
-    },
-    {
-      company: "The Big Search",
-      position: "Junior/Mid Software Engineer",
-      period: "Jul 2018 - Nov 2020",
-      description: "Built interactive web solutions and APIs with Django, managing large datasets using Pandas and relational databases; implemented OAuth 2.0 authentication, Elasticsearch setup, and data migration from RDBMS for optimized querying; developed ML/NLP algorithms for automation and data tagging.",
-      technologies: "Python, Django (WSGI), OAuth 2.0, LAMP stack, MySQL, SQLite, Redis, Elasticsearch, Pandas, BeautifulSoup, Selenium, NLP/ML libraries, JSON/REST APIs, Linux"
-    }
-  ],
-  education: {
-    institution: "Brainster",
-    degree: "Data Science/Python Mentor",
-    period: "May 2021 - Apr 2023",
-    details: "Conducting Macedonian and international (English) online courses with numerous examples and exercises"
-  },
-  skills: {
-    languages: ["Python", "Django", "FastAPI", "Flask", "Vue.js", "WSGI"],
-    backend: ["REST APIs", "Full-stack Development", "Microservices", "ETL Pipelines"],
-    data: ["Pandas", "Elasticsearch", "SQL/NoSQL", "NLP", "ML Algorithms"],
-    cloud: ["AWS Lambda", "ECS", "S3", "Docker", "Kubernetes", "CI/CD"],
-    tools: ["DVC", "RabbitMQ", "Grafana", "BeautifulSoup", "Selenium"],
-    other: ["Pydantic", "Multithreading", "Multiprocessing", "Linux OS", "Agile", "Mentoring"]
-  },
-  projects: [
-    {
-      name: "Socially Powerful",
-      description: "ML/Software Engineer - Built Django REST API and web scraping system to collect data from social media providers; gathered, processed, and stored data efficiently in a MySQL database for further analysis.",
-      technologies: ["Python", "Django", "REST API", "MySQL", "BeautifulSoup", "Selenium"]
-    },
-    {
-      name: "Influencers Club",
-      description: "Full Stack Software Engineer - Developed and maintained backend for a marketing platform using Python and Django; implemented subscription payment components with Stripe on both backend and frontend; supported frontend development using vanilla JS, TypeScript, and jQuery.",
-      technologies: ["Python", "Django", "Stripe", "JavaScript", "TypeScript", "jQuery", "REST API"]
-    }
-  ],
-  languages: [
-    { language: "Macedonian", level: "Native" },
-    { language: "English", level: "Professional Working" }
-  ]
+  name: portfolioDataRaw.personal.name,
+  title: portfolioDataRaw.personal.title,
+  location: portfolioDataRaw.personal.location,
+  email: portfolioDataRaw.personal.email,
+  phone: portfolioDataRaw.personal.phone,
+  linkedin: portfolioDataRaw.personal.social.linkedin,
+  summary: portfolioDataRaw.personal.summary,
+  experience: portfolioDataRaw.experience.map((exp: any) => ({
+    company: exp.company,
+    position: exp.position,
+    period: exp.period,
+    description: exp.description,
+    technologies: exp.technologies
+  })),
+  education: portfolioDataRaw.education,
+  skills: portfolioDataRaw.skills,
+  projects: portfolioDataRaw.projects.map((proj: any) => ({
+    name: proj.name,
+    description: proj.description,
+    technologies: proj.technologies,
+    period: proj.period,
+    projectUrl: proj.projectUrl
+  })),
+  languages: portfolioDataRaw.languages
 };
 
 // Icons
@@ -312,7 +242,7 @@ function Experience() {
               </div>
               <p className="text-sm text-slate-400 mb-3 leading-relaxed">{exp.description}</p>
               <div className="flex flex-wrap gap-1.5">
-                {exp.technologies.split(', ').map((tech, i) => (
+                {exp.technologies.split(', ').map((tech: string, i: number) => (
                   <span key={i} className="px-2 py-0.5 bg-slate-800 text-slate-400 text-xs rounded">
                     {tech}
                   </span>
@@ -331,21 +261,56 @@ function Education() {
   return (
     <section id="education" className="py-16">
       <div className="max-w-5xl mx-auto px-6">
-        <SectionTitle>Education & Mentoring</SectionTitle>
-        <div className="max-w-xl mx-auto">
-          <div className="bg-slate-900/50 rounded-lg p-6 border border-slate-800">
-            <div className="flex items-center gap-4 mb-3">
-              <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
-                <GraduationCapIcon className="w-6 h-6 text-white" />
+        <SectionTitle>Education & Certifications</SectionTitle>
+        <div className="grid md:grid-cols-2 gap-6">
+          {portfolioData.education && portfolioData.education.map((edu: any) => (
+            <div key={edu.id} className="bg-slate-900/50 rounded-lg p-6 border border-slate-800 hover:border-blue-500/50 transition-colors">
+              <div className="flex items-start gap-4 mb-3">
+                <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <GraduationCapIcon className="w-6 h-6 text-white" />
+                </div>
+                <div className="flex-1">
+                  <div className="flex items-center gap-2 mb-1">
+                    <h3 className="text-lg font-semibold text-white">{edu.degree}</h3>
+                    <span
+                      className={`text-xs px-2 py-1 rounded-full ${
+                        edu.type === 'degree'
+                          ? 'bg-blue-500/20 text-blue-400'
+                          : edu.type === 'mentorship'
+                          ? 'bg-purple-500/20 text-purple-400'
+                          : edu.type === 'certification'
+                          ? 'bg-green-500/20 text-green-400'
+                          : 'bg-gray-500/20 text-gray-400'
+                      }`}
+                    >
+                      {edu.type === 'degree'
+                        ? 'Degree'
+                        : edu.type === 'mentorship'
+                        ? 'Mentorship'
+                        : edu.type === 'certification'
+                        ? 'Certification'
+                        : 'Other'}
+                    </span>
+                  </div>
+                  <p className="text-sm text-blue-400">{edu.institution}</p>
+                  <p className="text-xs text-slate-500">{edu.startDate} - {edu.endDate}</p>
+                </div>
               </div>
-              <div>
-                <h3 className="text-lg font-semibold text-white">{portfolioData.education.institution}</h3>
-                <p className="text-sm text-blue-400">{portfolioData.education.period}</p>
-              </div>
+              {edu.description && (
+                <p className="text-sm text-slate-300 mb-3">{edu.description}</p>
+              )}
+              {edu.type === 'certification' && edu.certificateUrl && (
+                <a 
+                  href={edu.certificateUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block mt-2 px-3 py-1.5 bg-green-500/20 text-green-400 text-xs font-medium rounded hover:bg-green-500/30 transition-colors"
+                >
+                  View Certificate
+                </a>
+              )}
             </div>
-            <p className="text-sm text-slate-300 mb-2">{portfolioData.education.degree}</p>
-            <p className="text-xs text-slate-500">{portfolioData.education.details}</p>
-          </div>
+          ))}
         </div>
       </div>
     </section>
@@ -399,22 +364,40 @@ function Projects() {
       <div className="max-w-5xl mx-auto px-6">
         <SectionTitle>Projects</SectionTitle>
         <div className="grid sm:grid-cols-2 gap-4">
-          {portfolioData.projects.map((project, index) => (
+          {portfolioData.projects.map((project: any, index: number) => (
             <div key={index} className="bg-slate-900/50 rounded-lg p-5 border border-slate-800">
-              <div className="flex items-center gap-3 mb-3">
-                <div className="w-8 h-8 bg-slate-800 rounded-lg flex items-center justify-center">
-                  <FolderIcon className="w-4 h-4 text-orange-400" />
+              <div className="flex items-start justify-between gap-3 mb-2">
+                <div className="flex items-center gap-3">
+                  <div className="w-8 h-8 bg-slate-800 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <FolderIcon className="w-4 h-4 text-orange-400" />
+                  </div>
+                  <h3 className="text-sm font-semibold text-white">{project.name}</h3>
                 </div>
-                <h3 className="text-sm font-semibold text-white">{project.name}</h3>
               </div>
+              {project.role && (
+                <p className="text-xs text-blue-400 mb-2 font-medium">{project.role}</p>
+              )}
+              {project.period && (
+                <p className="text-xs text-slate-500 mb-2">{project.period}</p>
+              )}
               <p className="text-xs text-slate-400 mb-3 leading-relaxed">{project.description}</p>
-              <div className="flex flex-wrap gap-1.5">
-                {project.technologies.map((tech, techIndex) => (
+              <div className="flex flex-wrap gap-1.5 mb-3">
+                {project.technologies.map((tech: string, techIndex: number) => (
                   <span key={techIndex} className="px-2 py-0.5 bg-slate-800 text-slate-500 text-xs rounded">
                     {tech}
                   </span>
                 ))}
               </div>
+              {project.projectUrl && (
+                <a
+                  href={project.projectUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block mt-2 px-3 py-1.5 bg-green-500/20 text-green-400 text-xs font-medium rounded hover:bg-green-500/30 transition-colors"
+                >
+                  View Project
+                </a>
+              )}
             </div>
           ))}
         </div>

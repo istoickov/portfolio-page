@@ -1,0 +1,338 @@
+{
+    "personal": {
+        "name": "Ivan Stoichkov",
+        "title": "Senior Python Developer",
+        "location": "Tetovo, Macedonia",
+        "phone": "+389 (0)78 221 198",
+        "email": "iv.stoickov@gmail.com",
+        "social": {
+            "linkedin": "https://linkedin.com/in/stoickov",
+            "github": "https://github.com/istoickov"
+        },
+        "summary": "Experienced Python Developer with 8+ years building and maintaining web applications. Skilled in APIs, integrations, full-stack development, and data engineering (ETL pipelines, data processing, SQL/NoSQL)."
+    },
+    "experience": [
+        {
+            "id": 1,
+            "company": "Arch Systems IO",
+            "position": "Data Engineer / Senior Software Engineer",
+            "period": "Dec 2025 - Present",
+            "description": "Designed and maintained ETL pipelines and data architectures, processing large-scale datasets into standardized models; built backend services, implemented async workflows, performed data analysis and validation, monitored system performance, supported deployment, and ensured data accuracy, reliability, and team efficiency.",
+            "technologies": "Python, Django, SQL, Pydantic, Pandas, RabbitMQ, Grafana, Jupyter Notebooks, JSON/XML/Parquet, AI tools (ChatGPT, Claude)"
+        },
+        {
+            "id": 2,
+            "company": "Luxe Software",
+            "position": "Senior Software Engineer",
+            "period": "Jun 2025 - Nov 2025",
+            "description": "Developed backend and full-stack solutions, taking ownership of projects and driving technical decisions; improved system reliability and performance, and collaborated with cross-functional teams to deliver scalable, high-quality software.",
+            "technologies": "Python, Django, Docker, Vue.js"
+        },
+        {
+            "id": 3,
+            "company": "Valtech",
+            "position": "Senior Software Engineer",
+            "period": "Apr 2024 - Jun 2025",
+            "description": "Designed and developed serverless, event-driven microservices for fintech loan management and payment systems; implemented backend components, business logic, and third-party webhook integrations; ensured scalability, security, and performance; led feature scoping and technical decisions.",
+            "technologies": "Python, Django, AWS Lambda, PostgreSQL, SQS, S3, Docker, Kubernetes, event-driven architecture, webhooks, unit & integration testing"
+        },
+        {
+            "id": 4,
+            "company": "Iprova",
+            "position": "Senior Software Engineer",
+            "period": "Mar 2023 - Apr 2024",
+            "description": "Developed backend and full-stack components for a data-driven project, including ETL pipelines and core functionalities; built and maintained a custom Python library and Django management commands; improved performance through parallel processing; implemented security and data solutions.",
+            "technologies": "Python, Django, Vue.js, PostgreSQL, Elasticsearch, Docker, Kubernetes, multithreading, multiprocessing, unit & integration testing"
+        },
+        {
+            "id": 5,
+            "company": "Polar Cape",
+            "position": "Senior Software Engineer",
+            "period": "Mar 2022 - Mar 2023",
+            "description": "Developed backend components and REST APIs for a fintech risk management system, improving performance and implementing secure, scalable solutions; structured code using functional programming practices; managed dependencies and deployments with Docker and AWS ECS.",
+            "technologies": "Python, FastAPI, Pydantic, Poetry, Docker, AWS ECS, AWS S3, DVC, GitHub Actions, CI/CD pipelines, unit & integration testing"
+        },
+        {
+            "id": 6,
+            "company": "Musala Soft",
+            "position": "Mid/Senior Software Engineer",
+            "period": "Jul 2021 - Mar 2022",
+            "description": "Developed backend components and contributed as a Data/Backend Engineer on a data-driven project, handling data gathering, cleaning, and storage for analysis; optimized Elasticsearch queries and index structures for efficient data retrieval.",
+            "technologies": "Python, Django, Elasticsearch"
+        },
+        {
+            "id": 7,
+            "company": "Intertec.io",
+            "position": "Mid Software Engineer",
+            "period": "Nov 2020 - Jul 2021",
+            "description": "Developed serverless backend solutions for a medical software system using AWS Lambda to collect, process, and standardize data from multiple APIs; built real-time data pipelines as a Data/Backend Engineer using Scala and Spark.",
+            "technologies": "Python, AWS Lambda, Scala, Apache Spark"
+        },
+        {
+            "id": 8,
+            "company": "The Big Search",
+            "position": "Junior/Mid Software Engineer",
+            "period": "Jul 2018 - Nov 2020",
+            "description": "Built interactive web solutions and APIs with Django, managing large datasets using Pandas and relational databases; implemented OAuth 2.0 authentication, Elasticsearch setup, and data migration from RDBMS for optimized querying; developed ML/NLP algorithms for automation and data tagging.",
+            "technologies": "Python, Django (WSGI), OAuth 2.0, LAMP stack, MySQL, SQLite, Redis, Elasticsearch, Pandas, BeautifulSoup, Selenium, NLP/ML libraries, JSON/REST APIs, Linux"
+        }
+    ],
+    "education": [
+        {
+            "id": 1,
+            "type": "degree",
+            "degree": "Computer Science Engineer",
+            "institution": "Faculty of Computer Science and Engineering, North Macedonia",
+            "startDate": "2014",
+            "endDate": "2018",
+            "description": "Comprehensive computer science education with focus on software engineering"
+        },
+        {
+            "id": 2,
+            "type": "degree",
+            "degree": "Mathematics",
+            "institution": "SOUG Kiril Pejchinovikj, North Macedonia",
+            "startDate": "2010",
+            "endDate": "2014",
+            "description": "Secondary education with emphasis on mathematics"
+        },
+        {
+            "id": 3,
+            "type": "mentorship",
+            "degree": "Data Science/Python Mentor",
+            "institution": "Brainster",
+            "startDate": "2021",
+            "endDate": "2023",
+            "description": "Conducted Macedonian and international online courses on Python and Data Science with numerous examples and exercises"
+        },
+        {
+            "id": 4,
+            "type": "certification",
+            "degree": "Data Engineering Project SQL, Python, Airflow, Docker, CI/CD",
+            "institution": "Udemy",
+            "startDate": "2025",
+            "endDate": "2025",
+            "description": "Comprehensive course on data engineering concepts and tools",
+            "certificateUrl": "https://www.udemy.com/certificate/UC-1f1863c4-0a05-487a-932e-4dbf1a2d9713/"
+        },
+        {
+            "id": 5,
+            "type": "certification",
+            "degree": "Design Patterns in Python",
+            "institution": "Udemy",
+            "startDate": "2021",
+            "endDate": "2021",
+            "description": "Master design patterns and best practices in Python programming",
+            "certificateUrl": "https://www.udemy.com/certificate/UC-ad72a888-2cc1-4968-a47a-b9db7cc6bb14/"
+        },
+        {
+            "id": 6,
+            "type": "certification",
+            "degree": "Mastering Django - AJAX, Class Based Views, Forms",
+            "institution": "Udemy",
+            "startDate": "2020",
+            "endDate": "2020",
+            "description": "Advanced Django development techniques and best practices",
+            "certificateUrl": "https://www.udemy.com/certificate/UC-957a119e-4723-4eb2-ab00-d78ac77cefa0/"
+        },
+        {
+            "id": 7,
+            "type": "certification",
+            "degree": "Advanced Web Development with Django",
+            "institution": "Udemy",
+            "startDate": "2020",
+            "endDate": "2020",
+            "description": "Deep dive into advanced web development with Django framework",
+            "certificateUrl": "https://www.udemy.com/certificate/UC-171bff25-e05b-4ba0-8a66-a554296edcd0/"
+        }
+    ],
+    "skills": {
+        "languages": [
+            "Python",
+            "Django",
+            "FastAPI",
+            "Flask",
+            "React",
+            "Vue.js",
+            "JavaScript",
+            "TypeScript"
+        ],
+        "backend": [
+            "REST APIs",
+            "Full-stack Development",
+            "Microservices",
+            "Event-driven Architecture",
+            "Serverless (AWS Lambda)",
+            "OAuth 2.0"
+        ],
+        "data": [
+            "ETL Pipelines",
+            "Pandas",
+            "Elasticsearch",
+            "SQL/NoSQL",
+            "Pydantic",
+            "NLP",
+            "ML Algorithms",
+            "Data Analysis"
+        ],
+        "cloud": [
+            "AWS (Lambda, ECS, S3, SQS)",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "DVC",
+            "GitHub Actions"
+        ],
+        "tools": [
+            "RabbitMQ",
+            "Grafana",
+            "Jupyter Notebooks",
+            "BeautifulSoup",
+            "Selenium",
+            "PostgreSQL",
+            "MySQL",
+            "Redis"
+        ],
+        "other": [
+            "Multithreading",
+            "Multiprocessing",
+            "Linux OS",
+            "Agile",
+            "Mentoring",
+            "Web Scraping",
+            "API Integration"
+        ]
+    },
+    "projects": [
+        {
+            "id": 1,
+            "name": "Socially Powerful",
+            "role": "ML/Software Engineer [Freelancer]",
+            "period": "Jun 2020 - Aug 2020",
+            "description": "Built Django REST API and web scraping system to collect data from social media providers; gathered, processed, and stored data efficiently in a MySQL database for further analysis.",
+            "projectUrl": "",
+            "technologies": [
+                "Python",
+                "Django",
+                "REST API",
+                "MySQL",
+                "BeautifulSoup",
+                "Selenium"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Influencers Club",
+            "role": "Full Stack Software Engineer [Freelancer]",
+            "period": "Apr 2019 - Sep 2019",
+            "description": "Developed and maintained backend for a marketing platform using Python and Django; implemented subscription payment components with Stripe on both backend and frontend; supported frontend development using vanilla JS, TypeScript, and jQuery.",
+            "projectUrl": "",
+            "technologies": [
+                "Python",
+                "Django",
+                "Stripe",
+                "JavaScript",
+                "TypeScript",
+                "jQuery",
+                "REST API"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "LLM Recommendation System",
+            "role": "Full Stack Developer [Personal Project]",
+            "period": "Oct 2024 - Dec 2024",
+            "description": "This system uses Large Language Models (LLMs) to generate personalised recommendations by querying a database of profiles. The backend is built with FastAPI and integrates with FAISS for efficient semantic search and Redis for caching recent queries. The frontend, built with React, provides an interactive interface for submitting queries and viewing recommendations.",
+            "projectUrl": "https://github.com/istoickov/LLM-recommendation-system",
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "Redis",
+                "MongoDB",
+                "Docker",
+                "React.js"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Android reminder app",
+            "role": "Java Android Intern [PolarCape Project]",
+            "period": "Oct 2024 - Dec 2024",
+            "description": "Android app that allows users to create and manage reminders with a simple and intuitive interface. The app uses SQLite for local data storage and follows Material Design principles for a modern look and feel.",
+            "projectUrl": "https://github.com/istoickov/ReminderApp",
+            "technologies": [
+                "Java",
+                "Android Studio",
+                "SQLite",
+                "Material Design"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Facebook social network analysis (SNA)",
+            "role": "Data Scientist [Uni Project]",
+            "period": "2017 - 2017",
+            "description": "This project analyzes the social network structure of Facebook using Python and NetworkX. It involves collecting data on user interactions, constructing a graph representation of the network, and applying various SNA metrics to identify influential users, community structures, and overall network properties.",
+            "projectUrl": "https://github.com/istoickov/SNA",
+            "technologies": [
+                "Python",
+                "NetworkX",
+                "Matplotlib",
+                "Pandas",
+                "Jupyter Notebooks"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "LLM Recommendation System",
+            "role": "NLP [Uni Project]",
+            "period": "2017 - 2017",
+            "description": "This project implements a recommendation system using Natural Language Processing (NLP) techniques. It processes textual data to extract features and build a model that can provide personalized recommendations based on user preferences and behavior.",
+            "projectUrl": "https://github.com/istoickov/NLP",
+            "technologies": [
+                "Python",
+                "Natural Language Processing (NLP)",
+                "Scikit-learn",
+                "Pandas",
+                "Jupyter Notebooks"
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Fruit Detection with CNNs",
+            "role": "ML & Computer Vision [Uni Project]",
+            "period": "2017 - 2017",
+            "description": "This project uses OpenCV and Scikit-learn to build a fruit detection system. It involves collecting and preprocessing a dataset of fruit images, extracting features using computer vision techniques, and training a model to classify different types of fruits with high accuracy.",
+            "projectUrl": "https://github.com/istoickov/FruitDetection",
+            "technologies": [
+                "Python",
+                "OpenCV",
+                "Scikit-learn"
+            ]
+        },
+        {
+            "id": 8,
+            "name": "NASA Space Apps Challenge 2017",
+            "role": "Software Developer [Hackathon Project]",
+            "period": "2017 - 2017",
+            "description": "This project was developed for the NASA Space Apps Challenge 2017, where we created a desktop application to visualize and analyze space-related data. The application allows users to explore various datasets, such as satellite imagery and space weather data, using an intuitive interface built with Windows Forms.",
+            "projectUrl": "https://github.com/istoickov/NASASpaceApps2017",
+            "technologies": [
+                "C#",
+                ".NET",
+                "Windows Forms",
+                "SQLite"
+            ]
+        }
+    ],
+    "languages": [
+        {
+            "language": "Macedonian",
+            "level": "Native"
+        },
+        {
+            "language": "English",
+            "level": "Professional Working"
+        }
+    ]
+}
