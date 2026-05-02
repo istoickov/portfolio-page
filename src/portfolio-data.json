@@ -9,7 +9,7 @@
             "linkedin": "https://linkedin.com/in/stoickov",
             "github": "https://github.com/istoickov"
         },
-        "summary": "Experienced Python Developer with 8+ years building and maintaining web applications. Skilled in APIs, integrations, full-stack development, and data engineering (ETL pipelines, data processing, SQL/NoSQL)."
+        "summary": "Experienced Python Developer with 8+ years building and maintaining web applications. Skilled in APIs, Integrations, Full-stack development, and Data engineering (ETL pipelines, data processing, SQL/NoSQL)."
     },
     "experience": [
         {
@@ -17,15 +17,15 @@
             "company": "Arch Systems IO",
             "position": "Data Engineer / Senior Software Engineer",
             "period": "Dec 2025 - Present",
-            "description": "Designed and maintained ETL pipelines and data architectures, processing large-scale datasets into standardized models; built backend services, implemented async workflows, performed data analysis and validation, monitored system performance, supported deployment, and ensured data accuracy, reliability, and team efficiency.",
-            "technologies": "Python, Django, SQL, Pydantic, Pandas, RabbitMQ, Grafana, Jupyter Notebooks, JSON/XML/Parquet, AI tools (ChatGPT, Claude)"
+            "description": "Designed and maintained ETL pipelines and data architectures, processing large-scale datasets into standardized models. Built backend services, implemented async workflows, performed data analysis and validation, monitored system performance, supported deployment, and ensured data accuracy, AB testing, reliability, and team efficiency.",
+            "technologies": "Python, Django, SQL, Pydantic, Pandas, Athena, RabbitMQ, Grafana, Jupyter Notebooks, JSON/XML/Parquet, AI tools (ChatGPT; Claude Code)"
         },
         {
             "id": 2,
             "company": "Luxe Software",
             "position": "Senior Software Engineer",
             "period": "Jun 2025 - Nov 2025",
-            "description": "Developed backend and full-stack solutions, taking ownership of projects and driving technical decisions; improved system reliability and performance, and collaborated with cross-functional teams to deliver scalable, high-quality software.",
+            "description": "Developed backend and full-stack solutions, taking ownership of projects and driving technical decisions. Improved system reliability and performance, and collaborated with cross-functional teams to deliver scalable, high-quality software.",
             "technologies": "Python, Django, Docker, Vue.js"
         },
         {
@@ -33,23 +33,23 @@
             "company": "Valtech",
             "position": "Senior Software Engineer",
             "period": "Apr 2024 - Jun 2025",
-            "description": "Designed and developed serverless, event-driven microservices for fintech loan management and payment systems; implemented backend components, business logic, and third-party webhook integrations; ensured scalability, security, and performance; led feature scoping and technical decisions.",
-            "technologies": "Python, Django, AWS Lambda, PostgreSQL, SQS, S3, Docker, Kubernetes, event-driven architecture, webhooks, unit & integration testing"
+            "description": "Designed and developed serverless, event-driven microservices for fintech loan management and payment systems. Implemented backend components, business logic, and third-party webhook integrations. Ensured scalability, security, and performance. Led feature scoping and technical decisions.",
+            "technologies": "Python, Django, AWS Lambda, PostgreSQL, SQS, S3, Docker, Kubernetes, Event-driven architecture, Webhooks, Unit & Integration testing"
         },
         {
             "id": 4,
             "company": "Iprova",
             "position": "Senior Software Engineer",
             "period": "Mar 2023 - Apr 2024",
-            "description": "Developed backend and full-stack components for a data-driven project, including ETL pipelines and core functionalities; built and maintained a custom Python library and Django management commands; improved performance through parallel processing; implemented security and data solutions.",
-            "technologies": "Python, Django, Vue.js, PostgreSQL, Elasticsearch, Docker, Kubernetes, multithreading, multiprocessing, unit & integration testing"
+            "description": "Developed backend and full-stack components for a data-driven project, including ETL pipelines and core functionalities. Built and maintained a custom Python library and Django management commands. Improved performance through parallel processing. Implemented security and data solutions.",
+            "technologies": "Python, Django, Vue.js, PostgreSQL, Elasticsearch, Docker, Kubernetes, Multithreading, Multiprocessing, Unit & Integration testing"
         },
         {
             "id": 5,
             "company": "Polar Cape",
             "position": "Senior Software Engineer",
             "period": "Mar 2022 - Mar 2023",
-            "description": "Developed backend components and REST APIs for a fintech risk management system, improving performance and implementing secure, scalable solutions; structured code using functional programming practices; managed dependencies and deployments with Docker and AWS ECS.",
+            "description": "Developed backend components and REST APIs for a fintech risk management system, improving performance and implementing secure, scalable solutions. Structured code using functional programming practices. Managed dependencies and deployments with Docker and AWS ECS.",
             "technologies": "Python, FastAPI, Pydantic, Poetry, Docker, AWS ECS, AWS S3, DVC, GitHub Actions, CI/CD pipelines, unit & integration testing"
         },
         {
@@ -57,7 +57,7 @@
             "company": "Musala Soft",
             "position": "Mid/Senior Software Engineer",
             "period": "Jul 2021 - Mar 2022",
-            "description": "Developed backend components and contributed as a Data/Backend Engineer on a data-driven project, handling data gathering, cleaning, and storage for analysis; optimized Elasticsearch queries and index structures for efficient data retrieval.",
+            "description": "Developed backend components and contributed as a Data/Backend Engineer on a data-driven project, handling data gathering, cleaning, and storage for analysis. Optimized Elasticsearch queries and index structures for efficient data retrieval.",
             "technologies": "Python, Django, Elasticsearch"
         },
         {
@@ -65,7 +65,7 @@
             "company": "Intertec.io",
             "position": "Mid Software Engineer",
             "period": "Nov 2020 - Jul 2021",
-            "description": "Developed serverless backend solutions for a medical software system using AWS Lambda to collect, process, and standardize data from multiple APIs; built real-time data pipelines as a Data/Backend Engineer using Scala and Spark.",
+            "description": "Developed serverless backend solutions for a medical software system using AWS Lambda to collect, process, and standardize data from multiple APIs. Built real-time data pipelines as a Data/Backend Engineer using Scala and Spark.",
             "technologies": "Python, AWS Lambda, Scala, Apache Spark"
         },
         {
@@ -73,8 +73,8 @@
             "company": "The Big Search",
             "position": "Junior/Mid Software Engineer",
             "period": "Jul 2018 - Nov 2020",
-            "description": "Built interactive web solutions and APIs with Django, managing large datasets using Pandas and relational databases; implemented OAuth 2.0 authentication, Elasticsearch setup, and data migration from RDBMS for optimized querying; developed ML/NLP algorithms for automation and data tagging.",
-            "technologies": "Python, Django (WSGI), OAuth 2.0, LAMP stack, MySQL, SQLite, Redis, Elasticsearch, Pandas, BeautifulSoup, Selenium, NLP/ML libraries, JSON/REST APIs, Linux"
+            "description": "Built interactive web solutions and APIs with Django, managing large datasets using Pandas and relational databases. Implemented OAuth 2.0 authentication, Elasticsearch setup, and data migration from RDBMS for optimized querying. Developed ML/NLP algorithms for automation and data tagging.",
+            "technologies": "Python, Django, OAuth 2.0, LAMP stack, MySQL, SQLite, Redis, Elasticsearch, Pandas, BeautifulSoup, Selenium, NLP/ML libraries, JSON/REST APIs, Linux"
         }
     ],
     "education": [
@@ -196,6 +196,8 @@
         "other": [
             "Multithreading",
             "Multiprocessing",
+            "Event-driven programming",
+            "Unit & Integration Testing",
             "Linux OS",
             "Agile",
             "Mentoring",
