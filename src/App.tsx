@@ -10,6 +10,7 @@ const portfolioData = {
   email: portfolioDataRaw.personal.email,
   phone: portfolioDataRaw.personal.phone,
   linkedin: portfolioDataRaw.personal.social.linkedin,
+  github: portfolioDataRaw.personal.social.github,
   summary: portfolioDataRaw.personal.summary,
   experience: portfolioDataRaw.experience.map((exp: any) => ({
     company: exp.company,
@@ -96,6 +97,12 @@ const MapPinIcon = ({ className }: { className?: string }) => (
 const LinkedinIcon = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor">
     <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.209 24 24 23.227 24 22.271V1.729C24 .774 23.209 0 22.225 0h.003z"/>
+  </svg>
+);
+
+const GithubIcon = ({ className }: { className?: string }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12 .5C5.73.5.98 5.25.98 11.52c0 4.86 3.15 8.97 7.52 10.43.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.06.66-3.7-1.48-3.7-1.48-.5-1.26-1.23-1.6-1.23-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.47-2.44-.28-5-1.22-5-5.43 0-1.2.43-2.18 1.14-2.95-.12-.28-.5-1.4.1-2.9 0 0 .94-.3 3.08 1.13a10.7 10.7 0 0 1 5.6 0c2.14-1.43 3.07-1.13 3.07-1.13.6 1.5.22 2.62.1 2.9.71.77 1.14 1.75 1.14 2.95 0 4.22-2.57 5.14-5.02 5.42.39.34.73 1 .73 2.02 0 1.46-.01 2.64-.01 3 .01.29.2.64.76.53a10.52 10.52 0 0 0 7.5-10.43C23.02 5.25 18.27.5 12 .5z"/>
   </svg>
 );
 
@@ -203,6 +210,9 @@ function Hero() {
           <div className="flex gap-4 mt-6">
             <a href={portfolioData.linkedin} className="text-slate-500 hover:text-blue-400">
               <LinkedinIcon className="w-5 h-5" />
+            </a>
+            <a href={portfolioData.github} className="text-slate-500 hover:text-blue-400">
+              <GithubIcon className="w-5 h-5" />
             </a>
             <a href={`mailto:${portfolioData.email}`} className="text-slate-500 hover:text-blue-400">
               <MailIcon className="w-5 h-5" />
@@ -412,7 +422,8 @@ function Contact() {
     { icon: MailIcon, label: "Email", value: portfolioData.email, href: `mailto:${portfolioData.email}` },
     { icon: PhoneIcon, label: "Phone", value: portfolioData.phone, href: `tel:${portfolioData.phone}` },
     { icon: MapPinIcon, label: "Location", value: portfolioData.location, href: null },
-    { icon: LinkedinIcon, label: "LinkedIn", value: "View Profile", href: portfolioData.linkedin }
+    { icon: LinkedinIcon, label: "LinkedIn", value: "View Profile", href: portfolioData.linkedin },
+    { icon: GithubIcon, label: "Github", value: "View Profile", href: portfolioData.github }
   ];
 
   return (
